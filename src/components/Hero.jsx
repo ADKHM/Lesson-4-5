@@ -16,7 +16,7 @@ const Hero = () => {
           </div>
         </div>
         <div className='w-[500px] h-[500px] rounded-full bg-[#39DB4A] flex justify-center items-center'>
-          <img src="image copy 3.png" alt="hero-image" className='w-[350px] h-[350px]' />
+          <img src="image copy 4.png" alt="hero-image" className='w-[350px] h-[350px]' />
         </div>
       </div>
     </section>
